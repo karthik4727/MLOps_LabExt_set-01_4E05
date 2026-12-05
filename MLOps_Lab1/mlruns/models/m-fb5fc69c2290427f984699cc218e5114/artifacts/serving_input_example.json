@@ -1,0 +1,48 @@
+{
+  "dataframe_split": {
+    "columns": [
+      "study_hours",
+      "attendance_pct",
+      "assignment_score",
+      "internal_marks",
+      "internet_access"
+    ],
+    "data": [
+      [
+        7.0,
+        99.0,
+        71.4,
+        58.3,
+        "no"
+      ],
+      [
+        7.0,
+        65.0,
+        56.3,
+        30.4,
+        "yes"
+      ],
+      [
+        7.0,
+        68.2,
+        64.6,
+        57.3,
+        "no"
+      ],
+      [
+        2.0,
+        91.9,
+        67.2,
+        84.9,
+        "no"
+      ],
+      [
+        5.0,
+        65.2,
+        66.0,
+        85.4,
+        "yes"
+      ]
+    ]
+  }
+}

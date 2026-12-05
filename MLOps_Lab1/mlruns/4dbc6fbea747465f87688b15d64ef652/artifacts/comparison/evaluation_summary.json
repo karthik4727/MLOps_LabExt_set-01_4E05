@@ -1,0 +1,58 @@
+{
+  "best_model": "Random Forest",
+  "selection_criteria": "fail_class f1_score, fail_class recall, macro_f1, accuracy",
+  "models": [
+    {
+      "model_name": "Logistic Regression",
+      "positive_class": "fail",
+      "accuracy": 0.73,
+      "precision": 0.9714,
+      "recall": 0.7312,
+      "f1_score": 0.8344,
+      "pass_precision": 0.1667,
+      "pass_recall": 0.7143,
+      "pass_f1_score": 0.2703,
+      "macro_f1": 0.5523,
+      "roc_auc": 0.7573,
+      "confusion_matrix": [
+        [
+          68,
+          25
+        ],
+        [
+          2,
+          5
+        ]
+      ],
+      "confusion_matrix_path": "/mnt/c/Users/dhanu/Desktop/MLOps_Lab1/reports/evaluation/confusion_matrix_logistic_regression.png",
+      "classification_report_path": "/mnt/c/Users/dhanu/Desktop/MLOps_Lab1/reports/evaluation/classification_report_logistic_regression.txt",
+      "mlflow_run_id": "ecd87b8fb2df4649aeceaa1737c4f151"
+    },
+    {
+      "model_name": "Random Forest",
+      "positive_class": "fail",
+      "accuracy": 0.87,
+      "precision": 0.9444,
+      "recall": 0.914,
+      "f1_score": 0.929,
+      "pass_precision": 0.2,
+      "pass_recall": 0.2857,
+      "pass_f1_score": 0.2353,
+      "macro_f1": 0.5821,
+      "roc_auc": 0.722,
+      "confusion_matrix": [
+        [
+          85,
+          8
+        ],
+        [
+          5,
+          2
+        ]
+      ],
+      "confusion_matrix_path": "/mnt/c/Users/dhanu/Desktop/MLOps_Lab1/reports/evaluation/confusion_matrix_random_forest.png",
+      "classification_report_path": "/mnt/c/Users/dhanu/Desktop/MLOps_Lab1/reports/evaluation/classification_report_random_forest.txt",
+      "mlflow_run_id": "4dbc6fbea747465f87688b15d64ef652"
+    }
+  ]
+}

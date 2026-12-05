@@ -1,0 +1,53 @@
+{
+  "shape": [
+    500,
+    6
+  ],
+  "columns": [
+    "study_hours",
+    "attendance_pct",
+    "assignment_score",
+    "internal_marks",
+    "internet_access",
+    "result"
+  ],
+  "dtypes": {
+    "study_hours": "int64",
+    "attendance_pct": "float64",
+    "assignment_score": "float64",
+    "internal_marks": "float64",
+    "internet_access": "str",
+    "result": "str"
+  },
+  "missing_values": {
+    "study_hours": 0,
+    "attendance_pct": 0,
+    "assignment_score": 0,
+    "internal_marks": 0,
+    "internet_access": 0,
+    "result": 0
+  },
+  "duplicate_rows": 0,
+  "class_counts": {
+    "fail": 465,
+    "pass": 35
+  },
+  "class_proportions": {
+    "fail": 0.93,
+    "pass": 0.07
+  },
+  "grouped_numeric_means": {
+    "fail": {
+      "study_hours": 4.022,
+      "attendance_pct": 74.615,
+      "assignment_score": 64.061,
+      "internal_marks": 61.174
+    },
+    "pass": {
+      "study_hours": 5.571,
+      "attendance_pct": 83.534,
+      "assignment_score": 77.86,
+      "internal_marks": 67.837
+    }
+  }
+}

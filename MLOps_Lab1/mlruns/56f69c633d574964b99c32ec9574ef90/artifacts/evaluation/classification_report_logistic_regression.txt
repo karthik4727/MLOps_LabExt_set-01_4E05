@@ -1,0 +1,15 @@
+Model: Logistic Regression
+Positive Class: fail
+
+              precision    recall  f1-score   support
+
+        fail       0.97      0.73      0.83        93
+        pass       0.17      0.71      0.27         7
+
+    accuracy                           0.73       100
+   macro avg       0.57      0.72      0.55       100
+weighted avg       0.92      0.73      0.79       100
+
+Confusion Matrix (rows=true ['fail', 'pass'], cols=pred ['fail', 'pass']):
+[[68 25]
+ [ 2  5]]
